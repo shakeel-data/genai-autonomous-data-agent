@@ -1,76 +1,75 @@
 # ===== Core Data Science Stack =====
-pandas>=2.1.0
-numpy>=1.24.0
-scikit-learn>=1.3.0
-scipy>=1.11.0
+pandas>=2.2.0
+numpy>=1.26.4,<2.2.0
+scikit-learn>=1.5.0
+scipy>=1.13.0
 
 # ===== Machine Learning Algorithms =====
-xgboost>=2.0.0
-lightgbm>=4.1.0
-catboost>=1.2.0
+xgboost>=2.1.0
+lightgbm>=4.5.0
+catboost>=1.2.7
 
 # ===== Deep Learning =====
-tensorflow>=2.13.0
-torch>=2.1.0
+tensorflow>=2.18.0
+torch>=2.5.0
 
 # ===== Model Explainability =====
-shap>=0.43.0
-lime>=0.2.0
-dalex>=1.4.0
+shap>=0.46.0
+lime>=0.2.0.1
+dalex>=1.7.0
 
 # ===== Data Visualization =====
-matplotlib>=3.8.0
-seaborn>=0.13.0
-altair>=5.2.0
-plotly>=5.17.0
+matplotlib>=3.9.0
+seaborn>=0.13.2
+altair>=5.4.0
+plotly>=5.24.0
 
 # ===== Web Framework & Dashboard =====
-streamlit>=1.28.0
-streamlit-aggrid>=0.3.4
-streamlit-option-menu>=0.3.6
+streamlit>=1.40.0
+streamlit-aggrid>=1.0.5
+streamlit-option-menu>=0.4.0
 
 # ===== Database & SQL =====
-sqlalchemy>=2.0.0
-pymongo>=4.6.0
+sqlalchemy>=2.0.36
+pymongo>=4.10.0
 
 # ===== API & Integration =====
-requests>=2.31.0
-openai>=1.3.0
-anthropic>=0.8.0
+requests>=2.32.3
+openai>=1.55.0
+anthropic>=0.40.0
 
 # ===== Report Generation =====
-fpdf2>=2.7.4
-python-docx>=1.1.10
-jinja2>=3.1.0
-Pillow>=10.0.0
-psutil>=5.9.0
+fpdf2>=2.8.1
+python-docx>=1.1.2
+jinja2>=3.1.4
+Pillow>=11.0.0
+psutil>=6.1.0
 
 # ===== Development & Testing =====
-pytest>=7.4.0
-jupyter>=1.0.0
-notebook>=7.0.0
+pytest>=8.3.0
+jupyter>=1.1.1
+notebook>=7.2.0
 
 # ===== Environment & Configuration =====
-python-dotenv>=1.0.0
-pydantic>=2.5.0
+python-dotenv>=1.0.1
+pydantic>=2.10.0
 omegaconf>=2.3.0
 
 # ===== Utilities =====
-tqdm>=4.66.0
-rich>=13.7.0
-loguru>=0.7.0
-joblib>=1.1.0
-pathlib>=1.0.0
-cython>=3.0.0   # Required for Prophet builds
+tqdm>=4.67.0
+rich>=13.9.0
+loguru>=0.7.2
+joblib>=1.4.2
+cython>=3.0.11
 
 # ===== Time Series Forecasting =====
-prophet>=1.1.0   # Uses pystan internally, stable on Python 3.11
+prophet>=1.1.6
 
 # ===== Optional GPU Acceleration =====
-# cudf>=24.08.0        # Uncomment if NVIDIA GPU + CUDA installed
-# cuml>=24.08.0        # Uncomment if NVIDIA GPU + CUDA installed
+# cudf>=24.10.0        # Uncomment if NVIDIA GPU + CUDA installed
+# cuml>=24.10.0        # Uncomment if NVIDIA GPU + CUDA installed
 
 # ===== Optional Advanced Features =====
-umap-learn>=0.5.0
-hdbscan>=0.8.0
-weasyprint>=58.0  # For HTML to PDF conversion
+umap-learn>=0.5.7
+hdbscan>=0.8.40
+weasyprint>=63.0
