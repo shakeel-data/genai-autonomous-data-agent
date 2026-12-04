@@ -72,4 +72,4 @@ prophet>=1.1.6
 # ===== Optional Advanced Features =====
 umap-learn>=0.5.7
 hdbscan>=0.8.40
-weasyprint>=63.0
+weasyprint>=63.0 
